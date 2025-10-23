@@ -1,0 +1,22 @@
+print ("Hi, welcome to Calci ")
+def add(a1, a2):
+    return a1+a2
+def sub (a1, a2):
+    return a1-a2
+def mul (a1, a2):
+    return a1*a2
+def div (a1, a2):
+    return a1/a2
+print ("Select your wish buddy\n")
+print("a. Add\nb. Sub\nc. Mul\nd. Div")
+nir = input("Select the operation (a-d): ")
+a1 = int(input("Enter the first number = "))
+a2 = int(input("Enter the Second number = "))
+if nir == "a":
+    print ("your result is :", a1, "+", a2, "=", add(a1, a2))
+elif nir== "b":
+    print (a1, "-", a2, "=", sub(a1, a2))
+elif nir== "c":
+    print (a1, "*", a2, "=", mul(a1, a2))
+elif nir== "d":
+    print (a1, "/", a2, "=", div(a1, a2))
